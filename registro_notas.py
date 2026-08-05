@@ -1,3 +1,4 @@
+# Autor: Santiago González
 notas = []
 
 while True:
