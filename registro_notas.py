@@ -1,4 +1,5 @@
 # Autor: Santiago González
+# 05/08/2026
 notas = []
 
 while True:
